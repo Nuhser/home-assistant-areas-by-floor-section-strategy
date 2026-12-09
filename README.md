@@ -2,6 +2,7 @@
 
 > [!WARNING]
 > This repository is built around my setup using dynamic light groups with template lights (see [my blueprints](https://github.com/Nuhser/Home-Assistant-Blueprints)).
+>
 > If your setup differs, this strategy might not work as expected or at all.
 
 A section strategy that shows one area card per area, grouped by floor. Each area card gets light controls for `light.<slug>_lights` and `light.<slug>_decoration_lights`, shown only while those entities are available. `<slug>` is derived from the area **name** (for example "Lower Bathroom" becomes `lower_bathroom`), not from the area ID.
