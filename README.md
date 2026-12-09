@@ -1,16 +1,23 @@
-# Home Assistant Strategies
+# Areas by Floor Section Strategy (`custom:areas-by-floor`)
 
-Custom dashboard strategies for Home Assistant.
-
-## Areas by floor (`custom:areas-by-floor`)
+> [!WARNING]
+> This repository is built around my setup using dynamic light groups with template lights (see [my blueprints](https://github.com/Nuhser/Home-Assistant-Blueprints)).
+> If your setup differs, this strategy might not work as expected or at all.
 
 A section strategy that shows one area card per area, grouped by floor. Each area card gets light controls for `light.<slug>_lights` and `light.<slug>_decoration_lights`, shown only while those entities are available. `<slug>` is derived from the area **name** (for example "Lower Bathroom" becomes `lower_bathroom`), not from the area ID.
 
-### Installation
+## Installation
+
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Nuhser&repository=home-assistant-areas-by-floor-section-strategy)
+
+### Manually
 
 1. In HACS, open the menu, choose **Custom repositories**, add this repository with the type **Dashboard**.
 2. Download it and reload the browser.
-3. In a sections view, add a section via **Automatic section** under **Community sections**, or use YAML:
+
+## Usage
+
+In a sections view, add a section via **Automatic section** under **Community sections**, or use YAML:
 
 ```yaml
 sections:
@@ -25,7 +32,7 @@ sections:
           name: Küche
 ```
 
-### Options
+## Options
 
 | Option | Default | Description |
 | --- | --- | --- |
