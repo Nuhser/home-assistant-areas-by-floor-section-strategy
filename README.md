@@ -1,4 +1,4 @@
-# Areas by Floor Section Strategy (`custom:areas-by-floor`)
+# Areas by Floor Section Strategy
 
 > [!WARNING]
 > This repository is built around my setup using dynamic light groups with template lights (see [my blueprints](https://github.com/Nuhser/Home-Assistant-Blueprints)).
